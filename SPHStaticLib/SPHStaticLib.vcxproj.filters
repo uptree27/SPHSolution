@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{4f2fefc7-cdcb-4753-ba0e-a92bb0e7d381}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{47ac87df-ae71-40c5-8634-a719f77d4464}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\SPHMath">
+      <UniqueIdentifier>{53e4388b-726a-47a7-b1ad-ce3aae514613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\SPHMath">
+      <UniqueIdentifier>{5796ab19-b79e-46e3-a443-0c39a848fc1a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\SPHMath\Kernel">
+      <UniqueIdentifier>{debe3108-8a0e-4f08-a73f-4c53685dd200}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\SPHMath\Kernel">
+      <UniqueIdentifier>{f86c6e95-5708-4055-9c9e-6c387a38d25f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics">
+      <UniqueIdentifier>{8bbf359d-5ecf-44ad-ab77-e4446c1e2293}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics">
+      <UniqueIdentifier>{3c6fd06b-fd5a-4b3c-88ef-40332edc2943}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\ParticleSys">
+      <UniqueIdentifier>{c67d554f-389d-4104-9dff-7459118e9ec9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\Particle">
+      <UniqueIdentifier>{287424a0-4e8d-4d06-9650-0de5b3185e29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\ParticleSys">
+      <UniqueIdentifier>{da6c7ef1-328a-4997-b386-3c27005deeb4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\Particle">
+      <UniqueIdentifier>{7307c3b5-4a2c-4501-af15-39e713556fba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\ControlModel">
+      <UniqueIdentifier>{a29f3f08-e3ac-4747-b0de-2bf2dd1b7760}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\ControlModel">
+      <UniqueIdentifier>{b5fe0ef3-690d-420a-b156-ffe0725a19a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\Solver">
+      <UniqueIdentifier>{b8996599-4da0-49fe-9e92-570ebf923881}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\Solver">
+      <UniqueIdentifier>{81447b7f-bc5a-42d6-94a9-f9cda4c82491}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\TimeInt">
+      <UniqueIdentifier>{c55547f0-8012-4dd4-b765-83100e931ef7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\TimeInt">
+      <UniqueIdentifier>{cdf93ea9-f299-4983-9aa8-216115e104e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\Solver\WCSPH">
+      <UniqueIdentifier>{854d96eb-07e0-4433-aa92-635f56680495}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\Solver\WCSPH">
+      <UniqueIdentifier>{516a394e-e1a7-4bef-9254-8a6aa74404cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Physics\Boundary">
+      <UniqueIdentifier>{492c9252-4d4b-4d33-923b-43e1b07c8954}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Physics\Boundary">
+      <UniqueIdentifier>{fee5bac9-e98c-44d7-a29d-a8fa4fe1c8d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Post">
+      <UniqueIdentifier>{ba571aa2-457e-4173-ba1b-aae3c706cbfb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Post">
+      <UniqueIdentifier>{3726ed25-2eb9-45dd-a1ba-1e18781c054f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\SPHMath\Kernel\LucyQuarticKernelClass.h">
+      <Filter>include\SPHMath\Kernel</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SPHMath\Kernel\LucyQuarticDerivativeCoreClass.h">
+      <Filter>include\SPHMath\Kernel</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SPHMath\Kernel\LucyQuarticKernelEvalFunc.h">
+      <Filter>include\SPHMath\Kernel</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\ParticleSys\particleSystem.h">
+      <Filter>include\Physics\ParticleSys</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Particle\particle.h">
+      <Filter>include\Physics\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Solver\DensitySolver.h">
+      <Filter>include\Physics\Solver</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Solver\MomentumSolver.h">
+      <Filter>include\Physics\Solver</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\TimeInt\TimeIntegrator.h">
+      <Filter>include\Physics\TimeInt</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Solver\WCSPH\WCSPH_Density.h">
+      <Filter>include\Physics\Solver\WCSPH</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Solver\WCSPH\WCSPH_Momentum.h">
+      <Filter>include\Physics\Solver\WCSPH</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Solver\WCSPH\WCSPH_TimeIntegrator.h">
+      <Filter>include\Physics\Solver\WCSPH</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\ControlModel\NS_WCSPH.h">
+      <Filter>include\Physics\ControlModel</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Physics\Boundary\BoundaryCondition.h">
+      <Filter>include\Physics\Boundary</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Post\VTKWriter.h">
+      <Filter>include\Post</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\SPHMath\Kernel\LucyQuarticKernelClass.cpp">
+      <Filter>src\SPHMath\Kernel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SPHMath\Kernel\LucyQuarticDerivativeCoreClass.cpp">
+      <Filter>src\SPHMath\Kernel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SPHMath\Kernel\LucyQuarticKernelEvalFunc.cpp">
+      <Filter>src\SPHMath\Kernel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Physics\ControlModel\NS_WCSPH.cpp">
+      <Filter>src\Physics\ControlModel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Physics\Solver\DensitySolver.cpp">
+      <Filter>src\Physics\Solver</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Physics\Solver\MomentumSolver.cpp">
+      <Filter>src\Physics\Solver</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Physics\TimeInt\TimeIntegrator.cpp">
+      <Filter>src\Physics\TimeInt</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Physics\Boundary\BoundaryCondition.cpp">
+      <Filter>src\Physics\Boundary</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="include\Physics\ParticleSys\particleSystem.inl">
+      <Filter>include\Physics\ParticleSys</Filter>
+    </None>
+    <None Include="include\Post\VTKWriter.inl">
+      <Filter>include\Post</Filter>
+    </None>
+  </ItemGroup>
+</Project>
